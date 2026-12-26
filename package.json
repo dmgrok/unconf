@@ -82,6 +82,9 @@
     "zod": "^4.6.7"
   },
   "overrides": {
+    "@sveltejs/kit": {
+      "cookie": "0.7.2"
+    },
     "@vercel/cli-config": {
       "zod": "$zod"
     }
